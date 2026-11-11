@@ -1,0 +1,19 @@
+# Downloaded survey data and intermediate arrays (re-downloadable from MAST / Gaia / VizieR)
+*.fits
+*.npz
+*.npy
+*.pkl
+mastDownload/
+hunt_data/
+followup/twin/tars/
+followup/twin/temp_*/
+followup/twin/cal_xmatch_raw.csv
+followup/twin/cal_xm_*.csv
+followup/twin/viz_*.csv
+
+# Run logs (contain local machine paths)
+*.log
+
+# Python / OS clutter
+__pycache__/
+.DS_Store

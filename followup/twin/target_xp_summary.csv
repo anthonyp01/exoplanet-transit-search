@@ -1,0 +1,2 @@
+source_id,solution_id,bp_n_relevant_bases,bp_relative_shrinking,bp_n_measurements,bp_n_rejected_measurements,bp_standard_deviation,bp_chi_squared,bp_n_transits,bp_n_contaminated_transits,bp_n_blended_transits,rp_n_relevant_bases,rp_relative_shrinking,rp_n_measurements,rp_n_rejected_measurements,rp_standard_deviation,rp_chi_squared,rp_n_transits,rp_n_contaminated_transits,rp_n_blended_transits
+1651280857909230592,4545469030156206081,26,0.9999576,1506,7,1.0414673,1573.833,26,0,0,6,0.9999769,2055,18,1.0574751,2236.5068,36,0,1

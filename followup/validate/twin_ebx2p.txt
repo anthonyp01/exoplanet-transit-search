@@ -1,0 +1,5 @@
+twin world, EBx2P = the near-twin companion itself eclipsing at 2P=20.09 d; prior boost f for conditioning on a twin existing
+ f= 1: FPP(TRICERATOPS def)=0.460+-0.055  P(not planet)=0.079+-0.044  EBx2P=0.024 PTP=0.535 STP=0.380
+ f= 3: FPP(TRICERATOPS def)=0.484+-0.060  P(not planet)=0.122+-0.037  EBx2P=0.069 PTP=0.511 STP=0.362
+ f= 6: FPP(TRICERATOPS def)=0.516+-0.066  P(not planet)=0.178+-0.040  EBx2P=0.128 PTP=0.479 STP=0.338
+ f=10: FPP(TRICERATOPS def)=0.553+-0.072  P(not planet)=0.242+-0.052  EBx2P=0.195 PTP=0.443 STP=0.311
