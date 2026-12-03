@@ -55,9 +55,12 @@ Use Python 3.14. Some dependencies have no Python 3.15 packages yet.
 
 ```bash
 pip install -r requirements.txt
+pytest
 python run_hunt.py targets_nep.csv results.jsonl 8 3
 python triage.py results.jsonl targets_nep.csv toi.csv ctoi.csv candidates.csv
 ```
+
+`pytest` runs the tests in `tests/`. They add transits and eclipses to simulated light curves, then check that the search and triage recover the transit, flag the eclipsing binary, and find nothing in pure noise. They need no downloads.
 
 `toi.csv` and `ctoi.csv` are the TOI and CTOI tables from ExoFOP. Downloaded light curves are cached under `hunt_data/` (override with `HUNT_DATA`).
 
