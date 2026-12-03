@@ -51,8 +51,10 @@ So the signal reaches the validation threshold only after this project's own adj
 
 ## Running it
 
+Use Python 3.14. Some dependencies have no Python 3.15 packages yet.
+
 ```bash
-pip install numpy pandas scipy numba astropy astroquery lightkurve wotan batman-package triceratops matplotlib requests
+pip install -r requirements.txt
 python run_hunt.py targets_nep.csv results.jsonl 8 3
 python triage.py results.jsonl targets_nep.csv toi.csv ctoi.csv candidates.csv
 ```

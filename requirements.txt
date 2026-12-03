@@ -1,0 +1,19 @@
+# Use Python 3.14. On 3.15, lightkurve (which needs pandas < 3) and gaiaxpy (which needs h5py)
+# have no prebuilt packages yet, so pip tries to compile them and fails.
+# Lower bounds are the versions recorded for the September 2026 run.
+astropy>=8.0.1
+astroquery>=0.4.11
+lightkurve>=2.6.0
+matplotlib
+numba>=0.67.0
+numpy>=2.5.3
+pandas
+requests
+scipy>=1.18.1
+wotan
+pytest
+
+# followup/ only
+batman-package
+gaiaxpy
+triceratops
