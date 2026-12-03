@@ -8,7 +8,7 @@ A Python pipeline that searches NASA TESS light curves for transiting planets, t
 
 1. Queries MAST for every TESS sector of the star in the TARS light-curve collection and downloads them in parallel.
 2. Normalises each sector, removes starspot modulation on fast rotators, flattens slow trends with a biweight filter (wotan), clips flares and noisy stretches, and bins to 20 minutes.
-3. Runs a Numba-compiled box least squares search over 0.3–60 day periods (about 775,000 trial periods per star): per observing season first, then a fine search on all data around the five best peaks.
+3. Runs a Numba-compiled box least squares search over 0.3–60 day periods (a grid of about 80,000 trial periods): per observing season first, then a fine search on all data around the five best peaks.
 4. Measures each peak: depth and S/N, sinusoid-vs-box ratio, rotation harmonics, duration vs stellar density, odd/even depths, secondary eclipse, single-event dominance, and season-to-season consistency.
 5. Appends one JSON line per star, so a stopped run resumes where it left off.
 
